@@ -1,0 +1,102 @@
+{
+  "blockchain": {
+    "rpc_url": "https://your-rpc-provider.com/YOUR_API_KEY",
+    "buy_rpc_url": "https://your-rpc-provider.com/YOUR_API_KEY",
+    "factories": {
+      "v3": {
+        "address": "0x2a787b2362021cc3eea3c24c4748a6cd5b687382",
+        "event_signature": "0x6b04d68ca5c822b9c981d731c83ecb1356b96c8596c7659d397d234856a4537b"
+      },
+      "v4": {
+        "address": "0xe85a59c628f7d27878aceb4bf3b35733630083a9",
+        "event_signature": "0x9299d1d1a88d8e1abdc591ae7a167a6bc63a8f17d695804e9091ee33aa89fb67"
+      }
+    },
+    "poll_interval": 0.0025,
+    "special_wallets": {
+      "0xd9acd656a5f1b519c9e76a2a6092265a74186e58": {
+        "name": "Clanker Main Wallet",
+        "check_fid_only": true
+      }
+    }
+  },
+  "farcaster": {
+    "api_base_url": "https://client.farcaster.xyz/v2",
+    "check_interval": 900,
+    "wallet_refresh_interval": 604800,
+    "request_timeout": 20,
+    "pagination_limit": 1000,
+    "seed_urls": [
+      "https://farcaster.xyz/flynn.eth",
+      "https://farcaster.xyz/clanker",
+      "https://farcaster.xyz/lopezonchain.eth",
+      "https://farcaster.xyz/stephancill",
+      "https://farcaster.xyz/ace",
+      "https://farcaster.xyz/edit",
+      "https://farcaster.xyz/jaxer.eth",
+      "https://farcaster.xyz/apoorvlathey",
+      "https://farcaster.xyz/jasonkim.eth",
+      "https://farcaster.xyz/nickysap",
+      "https://farcaster.xyz/proxystudio.eth",
+      "https://farcaster.xyz/dish",
+      "https://farcaster.xyz/jesse",
+      "https://farcaster.xyz/pirosb3",
+      "https://farcaster.xyz/martin",
+      "https://farcaster.xyz/dwr.eth",
+      "https://farcaster.xyz/callcenter911.eth",
+      "https://farcaster.xyz/vitalik.eth",
+      "https://farcaster.xyz/dau",
+      "https://farcaster.xyz/jacek"
+    ]
+  },
+  "blacklisted_interfaces": ["Bankr"],
+  "test_token_keywords": [
+    "test",
+    "tst",
+    "testing",
+    "test_",
+    "test-",
+    "_test",
+    "-test",
+    "testtoken",
+    "test1",
+    "test2",
+    "test3",
+    "demo",
+    "example"
+  ],
+  "monitoring_mode": {
+    "enabled": false
+  },
+  "test_mode": {
+    "enabled": true,
+    "buy_amount_eth": 0.0001,
+    "gas_gwei": 1,
+    "interface_to_test": "clanker.world"
+  },
+  "autobuy": {
+    "enabled": true,
+    "min_followers": 5,
+    "default_buy_amount_eth": 0.5,
+    "high_follower_threshold": 500,
+    "high_follower_buy_amount_eth": 0.5,
+    "default_gas_gwei": 5,
+    "medium_follower_threshold": 50,
+    "high_follower_threshold_gas": 5,
+    "max_gas_gwei": 100,
+    "slippage": 100,
+    "mega_follower_threshold": 10000,
+    "mega_follower_gas_gwei": 5,
+    "mega_follower_max_previous_tokens": 2,
+    "mega_follower_buy_amount_eth": 0.5,
+    "ultra_follower_threshold": 50000,
+    "ultra_follower_gas_gwei": 5,
+    "ultra_follower_buy_amount_eth": 0.5,
+    "ultra_follower_count_test_tokens": true,
+    "ultra_follower_unlimited_tokens": true,
+    "v4_gas_config": {
+      "gas_price_gwei": 0.1,
+      "gas_limit": 1000000
+    }
+  }
+}
